@@ -8,6 +8,7 @@ project:
     - "notes/*.qmd"
     - "projects/*.qmd"
     - "research/*.qmd"
+    - "!papers/_template.qmd"
 website:
   title: "Research Notebook"
   description: "Mathematical foundations, paper notes and computational experiments"
@@ -18,6 +19,10 @@ website:
     left:
       - text: Home
         href: index.qmd
+      - text: Roadmap
+        href: roadmap.qmd
+      - text: Reading list
+        href: papers/index.qmd
       - text: Research
         href: research/index.qmd
     right:
@@ -30,16 +35,20 @@ website:
     contents:
       - text: Overview
         href: index.qmd
+      - text: Roadmap
+        href: roadmap.qmd
       - section: Research
         contents:
           - research/index.qmd
       - section: Concepts Along the Way
         contents:
           - concepts/index.qmd
+          - concepts/molecular-biology.qmd
           - concepts/gene-regulatory-networks.qmd
           - concepts/tf-dna-binding.qmd
-          - concepts/gene-expression.qmd
           - concepts/enhancer-promoter.qmd
+          - concepts/gene-expression.qmd
+          - concepts/perturbation-modelling.qmd
           - concepts/protein-protein.qmd
       - section: Reading List
         contents:

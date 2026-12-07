@@ -1,20 +1,34 @@
 ---
-title: "Gene expression prediction"
+title: "Gene expression and single-cell data"
 ---
 
-**Status:** To study.
+**Status:** To study · **Roadmap:** [Phase 5](../roadmap.qmd#phase-5)
 
 ## Orientation
 
-Gene expression describes the production of RNA or other gene products. Expression prediction asks how expression varies with biological conditions.
+How expression is measured and turned into a matrix of cells × genes, and the standard analysis steps applied before any modelling.
 
 ## Learning checklist
 
-- [ ] What is gene expression and how is it measured?
-- [ ] What is single-cell RNA sequencing?
-- [ ] What is a genetic or chemical perturbation?
-- [ ] How do regression and distribution prediction differ?
+- [ ] Bulk vs. single-cell RNA-seq
+- [ ] Expression matrices and AnnData
+- [ ] Quality control and normalization
+- [ ] PCA, UMAP and clustering
+- [ ] Differential expression
+- [ ] Batch effects and cell-type annotation
 
-## Personal notes
+## Reading
 
-To be added after studying this topic.
+- @luecken2019
+- @heumos2023
+- [Single-Cell Best Practices](https://www.sc-best-practices.org/) (online book)
+
+Tools: NumPy, pandas, AnnData, Scanpy, Matplotlib.
+
+## Exercise
+
+Load a public dataset in Scanpy; normalize, run PCA, cluster, plot a UMAP and identify the cell populations.
+
+## Notes
+
+Nothing yet.

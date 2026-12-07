@@ -2,19 +2,37 @@
 title: "TF–DNA binding"
 ---
 
-**Status:** To study.
+**Status:** To study · **Roadmap:** [Phase 3](../roadmap.qmd#phase-3)
 
 ## Orientation
 
-Transcription factors are proteins that can bind specific DNA regions and influence transcription.
+Transcription factors are proteins that bind specific DNA sequences and influence transcription. The modelling question is which sequences a factor binds and how strongly.
 
 ## Learning checklist
 
-- [ ] What is DNA transcription?
-- [ ] What is a DNA sequence motif?
-- [ ] What is chromatin accessibility?
-- [ ] What kinds of experimental data measure binding?
+- [ ] DNA transcription; sequence representation and one-hot encoding
+- [ ] Binding sites and sequence motifs
+- [ ] Position weight matrices and sequence logos
+- [ ] Binding affinity; ChIP-seq and other measurements
+- [ ] Chromatin accessibility
+- [ ] CNNs on sequences (DeepBind, DeepSEA)
 
-## Personal notes
+## Model
 
-To be added after studying this topic.
+$$S(s)=\sum_{i=1}^{L}\log\frac{p_i(s_i)}{q(s_i)}$$
+
+Log-likelihood ratio of the motif model $p_i$ against background $q$ for a sequence $s$ of length $L$.
+
+## Reading
+
+- @stormo2000
+- @alipanahi2015
+- @zhou2015
+
+## Exercise
+
+Implement a PWM and use it to score DNA sequences.
+
+## Notes
+
+Nothing yet.

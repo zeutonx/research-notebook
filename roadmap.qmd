@@ -1,0 +1,177 @@
+---
+title: "Roadmap"
+subtitle: "Computational genomics and gene regulation, in prerequisite order"
+---
+
+This is my study plan, not a record of finished work. Progress is tracked on the [reading list](papers/index.qmd) and the [concept pages](concepts/index.qmd).
+
+The order is biology first, then the maths that describes it, then methods, then papers. The newest deep learning papers can wait until I understand what the biological problems are. Papers are grouped by prerequisite, not strictly by date.
+
+Main path:
+
+> Molecular biology → gene regulation → gene regulatory networks → single-cell data analysis → perturbation modelling → graph neural networks and optimal transport
+
+Protein–protein binding (phase 7) runs in parallel and isn't a prerequisite for the rest.
+
+## Phase 1: Molecular biology foundations {#phase-1}
+
+**Time:** 2–3 weeks · **Concept page:** [Molecular biology foundations](concepts/molecular-biology.qmd)
+
+Cell structure, chromosomes and genomes; DNA, RNA and proteins; genes, exons and introns; transcription and translation; gene expression; transcription factors; promoters, enhancers and silencers; chromatin and epigenetics; knockout and knockdown.
+
+| Reading | Source |
+|---|---|
+| Ch. 6, *How Cells Read the Genome: From DNA to Protein* | @alberts2002 |
+| Ch. 7, *Control of Gene Expression* | @alberts2002 |
+
+The 4th edition is free on [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK21054/). These two chapters come before any research paper.
+
+**Done when** I can explain how a gene is expressed, what regulates it and how an intervention changes its expression.
+
+## Phase 2: Gene regulatory networks {#phase-2}
+
+**Time:** 2–3 weeks · **Concept page:** [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
+
+Directed and signed graphs, activation and repression, feedback and feedforward loops, network motifs, dynamical systems, Hill functions, Boolean networks, network inference.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 2002 | Network motifs in the transcriptional regulation network of *E. coli* [@shenorr2002] | Basic regulatory patterns |
+| 2007 | Network motifs: theory and experimental approaches [@alon2007] | Maths of regulatory circuits |
+| 2010 | Inferring regulatory networks from expression data using tree-based methods [@huynhthu2010] | GENIE3, regression-based inference |
+
+Simplest dynamical model, with $x_i$ the amount of gene product, $f_i$ production and regulation, and $\gamma_i$ degradation:
+
+$$\frac{dx_i}{dt}=f_i(x_1,\ldots,x_n)-\gamma_i x_i.$$
+
+**Exercise:** simulate a three-gene feedforward loop with ODEs in Python.
+
+## Phase 3: TF–DNA binding {#phase-3}
+
+**Time:** 2 weeks · **Concept page:** [TF–DNA binding](concepts/tf-dna-binding.qmd)
+
+DNA sequence representation, binding sites, motifs, position weight matrices (PWMs), sequence logos, binding affinity, ChIP-seq, one-hot encoding, CNNs.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 2000 | DNA binding sites: representation and discovery [@stormo2000] | Maths of binding motifs |
+| 2015 | DeepBind [@alipanahi2015] | CNNs on biological sequences |
+| 2015 | DeepSEA [@zhou2015] | Predicting regulatory effects of sequence |
+
+A PWM score for a sequence $s$ of length $L$, with $p_i$ the motif's base distribution at position $i$ and $q$ the background:
+
+$$S(s)=\sum_{i=1}^{L}\log\frac{p_i(s_i)}{q(s_i)}.$$
+
+This pulls in likelihood ratios, information theory and classification.
+
+**Exercise:** implement a PWM and score DNA sequences with it, before looking at DeepBind.
+
+## Phase 4: Enhancer–promoter interactions {#phase-4}
+
+**Time:** 2 weeks · **Concept page:** [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd)
+
+Cis-regulatory elements, chromatin accessibility, 3D genome organization, DNA looping, Hi-C, ATAC-seq, enhancer–gene association, link prediction on graphs.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 2019 | Long-range enhancer–promoter contacts in gene expression control [@schoenfelder2019] | Biology background |
+| 2019 | Activity-by-contact model [@fulco2019] | Quantitative enhancer–gene prediction |
+| 2021 | Enformer [@avsec2021] | Attention over long genomic ranges |
+
+**Exercise:** model enhancers and promoters as a bipartite graph and try distance-based link prediction as a baseline.
+
+## Phase 5: Gene expression and single-cell data {#phase-5}
+
+**Time:** 3 weeks · **Concept page:** [Gene expression and single-cell data](concepts/gene-expression.qmd)
+
+How measurements become data: bulk and single-cell RNA-seq, expression matrices, normalization, QC, PCA, UMAP, clustering, differential expression, batch effects, cell-type annotation.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 2019 | Current best practices in single-cell RNA-seq analysis: a tutorial [@luecken2019] | Full single-cell workflow |
+| 2023 | Best practices for single-cell analysis across modalities [@heumos2023] | Multimodal analysis |
+
+Hands-on companion: the [Single-Cell Best Practices](https://www.sc-best-practices.org/) online book.
+
+Tools: NumPy, pandas, AnnData, Scanpy, Matplotlib.
+
+**Exercise:** load a public dataset in Scanpy, then normalize, run PCA, cluster and plot a UMAP, and work out what the cell populations are.
+
+## Phase 6: Single-cell perturbation modelling {#phase-6}
+
+**Time:** 4–6 weeks · **Concept page:** [Single-cell perturbation modelling](concepts/perturbation-modelling.qmd)
+
+CRISPR and Perturb-seq, interventions, counterfactual prediction, VAEs, GRN inference, graph neural networks, optimal transport, out-of-distribution generalization.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 2016 | Perturb-seq [@dixit2016] | Where perturbation datasets come from |
+| 2017 | SCENIC [@aibar2017] | GRNs from single-cell data |
+| 2019 | scGen [@lotfollahi2019] | VAE-based response prediction |
+| 2023 | CellOracle [@kamimoto2023] | In silico gene perturbation |
+| 2023 | SCENIC+ [@bravo2023] | Enhancers, TFs and targets together |
+| 2023 | GEARS [@roohani2023] | GNNs for multigene perturbations |
+| 2023 | CellOT [@bunne2023] | Neural optimal transport, input-convex networks |
+| 2024 | Perturbation modelling mini-review [@gavriilidis2024] | Ties the approaches together |
+| 2025 | Deep learning vs. linear baselines [@ahlmanneltze2025] | Simple baselines are still competitive |
+
+Read the abstract and introduction of the 2024 review early for the overview, and come back to its technical sections after the prerequisites. CellOT and GEARS are the closest to my maths interests. The 2025 paper is a useful check on assuming bigger models predict better.
+
+## Phase 7: Protein–protein binding and geometric deep learning {#phase-7}
+
+**Time:** 3–4 weeks · parallel branch · **Concept page:** [Protein–protein binding](concepts/protein-protein.qmd)
+
+Amino acids, primary to quaternary structure, folding, binding interfaces, molecular graphs, docking, affinity, rotation and translation symmetry, invariant and equivariant networks.
+
+| Year | Paper | Why |
+|---:|---|---|
+| 1996 | Principles of protein–protein interactions [@jones1996] | Structural principles of binding |
+| 2021 | AlphaFold [@jumper2021] | Structure prediction |
+| 2022 | EquiDock [@ganea2022] | SE(3) equivariance, OT and differentiable alignment for docking |
+
+**Exercise:** represent a protein structure as a graph of residues and check how the representation changes under rotations and translations.
+
+## Maths alongside {#maths}
+
+| Maths | Where it shows up |
+|---|---|
+| Graph theory | Regulatory networks |
+| ODEs, dynamical systems | Regulatory dynamics, cell-state transitions |
+| Probability, information theory | Binding motifs |
+| Statistical inference | Expression analysis |
+| Sparse optimization | Network inference |
+| Convex optimization, optimal transport | Perturbation responses |
+| Graph neural networks | Regulatory interaction prediction |
+| Group theory, equivariance | Protein structure and binding |
+
+Reference for optimal transport: @peyre2019. Notes go in [Mathematical notes](notes/index.qmd).
+
+## Six-month schedule {#schedule}
+
+| | M1 | M2 | M3 | M4 | M5 | M6 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Molecular biology | ● | | | | | |
+| GRNs | ● | ● | | | | |
+| TF–DNA binding | | ● | | | | |
+| Enhancer–promoter | | | ● | | | |
+| Single-cell analysis | | | ● | ● | | |
+| Perturbation models | | | | ● | ● | |
+| Protein binding | | | | | | ● |
+| Maths | ● | ● | ● | ● | ● | ● |
+
+## First ten readings {#priority}
+
+1. @alberts2002, ch. 6
+2. @alberts2002, ch. 7
+3. @shenorr2002
+4. @alon2007
+5. @stormo2000
+6. @luecken2019
+7. @dixit2016
+8. @gavriilidis2024
+9. @roohani2023
+10. @bunne2023
+
+These are marked ★ on the [reading list](papers/index.qmd).
+
+Research questions are not the goal yet. They should come from understanding the assumptions, formulations and limits of existing methods.

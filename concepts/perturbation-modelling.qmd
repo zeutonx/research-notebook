@@ -1,0 +1,35 @@
+---
+title: "Single-cell perturbation modelling"
+---
+
+**Status:** To study · **Roadmap:** [Phase 6](../roadmap.qmd#phase-6)
+
+## Orientation
+
+Given control cells and cells under a genetic or chemical perturbation, predict the perturbed expression, including for perturbations not seen in training. Control and perturbed populations are usually unpaired, which is where optimal transport comes in.
+
+## Learning checklist
+
+- [ ] CRISPR screens and Perturb-seq
+- [ ] Counterfactual prediction
+- [ ] VAEs (scGen)
+- [ ] GRN-based in silico perturbation (CellOracle, SCENIC+)
+- [ ] Graph neural networks (GEARS)
+- [ ] Optimal transport between populations (CellOT)
+- [ ] Out-of-distribution generalization and baselines
+
+## Reading
+
+- @dixit2016
+- @aibar2017
+- @lotfollahi2019
+- @kamimoto2023
+- @bravo2023
+- @roohani2023
+- @bunne2023
+- @gavriilidis2024 ([notes](../papers/perturbation-review.qmd))
+- @ahlmanneltze2025
+
+## Notes
+
+Nothing yet.

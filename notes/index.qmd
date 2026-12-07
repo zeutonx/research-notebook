@@ -2,7 +2,7 @@
 title: "Mathematical Notes"
 ---
 
-Maths prerequisites for the biology side of this notebook.
+Maths prerequisites for the biology side of this notebook. The [roadmap](../roadmap.qmd#maths) lists which maths each phase needs.
 
 | Note | Status |
 |---|---|

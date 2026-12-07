@@ -6,4 +6,6 @@ No research question yet. This page is for questions that come up while reading 
 
 ## Current focus
 
-Learning the basics of gene regulation and single-cell perturbation modelling, and the maths used for them.
+Learning the basics of gene regulation and single-cell perturbation modelling, and the maths used for them. Main path, from the [roadmap](../roadmap.qmd):
+
+> Molecular biology → gene regulation → GRNs → single-cell data analysis → perturbation modelling → GNNs and optimal transport

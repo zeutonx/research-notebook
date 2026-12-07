@@ -9,6 +9,7 @@ Site: <https://zeutonx.github.io/research-notebook/> (built with Quarto, deploye
 | Path | Contents |
 |---|---|
 | `index.qmd` | Home page |
+| `roadmap.qmd` | Study plan: phases, readings, exercises, schedule |
 | `concepts/` | Biology topics I'm working through |
 | `papers/` | Reading list and paper notes |
 | `notes/` | Maths notes (optimal transport, graph learning) |
@@ -41,4 +42,6 @@ Pushing to `main` runs `.github/workflows/pages.yml`, which runs the tests, rend
 2. Link it from that folder's `index.qmd`.
 3. Add it to the sidebar in `_quarto.yml`.
 
-Citations go in `references.bib` and are cited as `[@key]`.
+For a paper note, copy `papers/_template.qmd` (it is excluded from rendering) and add a row to `papers/index.qmd`.
+
+Citations go in `references.bib` and are cited as `@key` or `[@key]`. The existing entries were pulled from doi.org.

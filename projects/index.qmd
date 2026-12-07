@@ -2,8 +2,15 @@
 title: "Projects"
 ---
 
-Small computational exercises. Each entry covers the problem, the code, the results and what I took from it.
+Small computational exercises, one per roadmap phase. Each entry covers the problem, the code, the results and what I took from it.
 
-| Project | Status |
-|---|---|
-| [Virtual gene knockout](virtual-knockout.qmd) | Starter exercise, not yet worked through |
+| Phase | Exercise | Status |
+|---:|---|---|
+| — | [Virtual gene knockout](virtual-knockout.qmd): propagate an intervention through a 4-gene linear model | Starter, not yet worked through |
+| 2 | Three-gene feedforward loop as ODEs | Planned |
+| 3 | Position weight matrix: build one and score sequences | Planned |
+| 4 | Enhancer–promoter bipartite graph with a distance-based link prediction baseline | Planned |
+| 5 | Scanpy walk-through: normalize, PCA, cluster, UMAP on a public dataset | Planned |
+| 7 | Protein residue graph under rotations and translations | Planned |
+
+Details for each planned exercise are in the [roadmap](../roadmap.qmd).

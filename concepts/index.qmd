@@ -2,12 +2,14 @@
 title: "Concepts Along the Way"
 ---
 
-Biology topics I'm working through. Each page has a short orientation and a checklist of questions.
+Topics in [roadmap](../roadmap.qmd) order. Each page has a short orientation, a checklist, the readings and an exercise.
 
-| Concept | Status |
-|---|---|
-| [Gene regulatory networks](gene-regulatory-networks.qmd) | To study |
-| [TF–DNA binding](tf-dna-binding.qmd) | To study |
-| [Gene expression prediction](gene-expression.qmd) | To study |
-| [Enhancer–promoter interaction](enhancer-promoter.qmd) | To study |
-| [Protein–protein binding](protein-protein.qmd) | To study |
+| Phase | Concept | Status |
+|---:|---|---|
+| 1 | [Molecular biology foundations](molecular-biology.qmd) | To study |
+| 2 | [Gene regulatory networks](gene-regulatory-networks.qmd) | To study |
+| 3 | [TF–DNA binding](tf-dna-binding.qmd) | To study |
+| 4 | [Enhancer–promoter interaction](enhancer-promoter.qmd) | To study |
+| 5 | [Gene expression and single-cell data](gene-expression.qmd) | To study |
+| 6 | [Single-cell perturbation modelling](perturbation-modelling.qmd) | To study |
+| 7 | [Protein–protein binding](protein-protein.qmd) | To study |

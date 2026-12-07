@@ -19,19 +19,24 @@ I use it to keep track of what I'm reading, write up concepts as I learn them an
 - Geometric deep learning
 - Computational biology
 
-## Starting points
+## Plan
 
-Topics on my list. Each page is a short orientation plus questions to answer.
+The [roadmap](roadmap.qmd) sets the order, about six months in total:
 
-- [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
-- [TF–DNA binding](concepts/tf-dna-binding.qmd)
-- [Gene expression prediction](concepts/gene-expression.qmd)
-- [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd)
-- [Protein–protein binding](concepts/protein-protein.qmd)
+1. [Molecular biology foundations](concepts/molecular-biology.qmd)
+2. [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
+3. [TF–DNA binding](concepts/tf-dna-binding.qmd)
+4. [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd)
+5. [Gene expression and single-cell data](concepts/gene-expression.qmd)
+6. [Single-cell perturbation modelling](concepts/perturbation-modelling.qmd)
+7. [Protein–protein binding](concepts/protein-protein.qmd) (parallel branch)
+
+**Now:** phase 1.
 
 ## Notebook
 
-- [Reading list](papers/index.qmd): papers to read
+- [Roadmap](roadmap.qmd): study order and schedule
+- [Reading list](papers/index.qmd): papers to read, by phase
 - [Paper comprehensions](papers/comprehensions.qmd): notes on papers I've finished
 - [Mathematical notes](notes/index.qmd): optimal transport, graph learning
 - [Projects](projects/index.qmd): small computational exercises

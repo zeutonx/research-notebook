@@ -2,19 +2,29 @@
 title: "Protein–protein binding"
 ---
 
-**Status:** To study.
+**Status:** To study · **Roadmap:** [Phase 7](../roadmap.qmd#phase-7) (parallel branch)
 
 ## Orientation
 
-Proteins can physically interact through molecular interfaces, affecting cellular functions.
+Proteins interact through binding interfaces. Structure lives in 3D, so models should respect rotations and translations.
 
 ## Learning checklist
 
-- [ ] What are amino acids and protein structures?
-- [ ] What is a binding interface?
-- [ ] How do binding prediction and affinity estimation differ?
-- [ ] Why might geometric representation learning be useful?
+- [ ] Amino acids; primary to quaternary structure; folding
+- [ ] Binding interfaces; docking vs. affinity prediction
+- [ ] Molecular graphs
+- [ ] Invariance vs. equivariance under SE(3)
 
-## Personal notes
+## Reading
 
-To be added after studying this topic.
+- @jones1996
+- @jumper2021
+- @ganea2022
+
+## Exercise
+
+Represent a protein structure as a residue graph and check how its features change under rotations and translations.
+
+## Notes
+
+Nothing yet.

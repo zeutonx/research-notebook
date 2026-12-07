@@ -1,0 +1,27 @@
+---
+title: "Paper title"
+---
+
+**Authors:** \
+**Year:** \
+**Link:** \
+**Reading status:** Not started \
+**Roadmap:** [Phase N](../roadmap.qmd#phase-n)
+
+Source: @citekey
+
+## Biological background
+
+## Problem formulation
+
+## Prerequisites
+
+## Mathematical foundations
+
+## Computational method
+
+## My understanding
+
+## Questions and limitations
+
+## Possible exercises

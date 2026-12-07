@@ -1,0 +1,28 @@
+---
+title: "Molecular biology foundations"
+---
+
+**Status:** To study · **Roadmap:** [Phase 1](../roadmap.qmd#phase-1)
+
+## Orientation
+
+Everything later in the roadmap assumes this: how DNA is read into RNA and protein, and what controls how much of each gene product a cell makes.
+
+## Learning checklist
+
+- [ ] Cell structure, chromosomes and genomes
+- [ ] DNA, RNA and proteins; genes, exons and introns
+- [ ] Transcription and translation
+- [ ] What gene expression means and how it is regulated
+- [ ] Transcription factors; promoters, enhancers and silencers
+- [ ] Chromatin and epigenetics
+- [ ] Knockout vs. knockdown
+
+## Reading
+
+- @alberts2002, ch. 6 *How Cells Read the Genome: From DNA to Protein*
+- @alberts2002, ch. 7 *Control of Gene Expression*
+
+## Notes
+
+Nothing yet.

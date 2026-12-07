@@ -2,19 +2,36 @@
 title: "A mini-review on perturbation modelling across single-cell omic modalities"
 ---
 
-**Reading status:** Not started.
+**Authors:** Gavriilidis, Vasileiou, Orfanou, Ishaque, Psomopoulos \
+**Year:** 2024 \
+**Link:** [doi:10.1016/j.csbj.2024.04.058](https://doi.org/10.1016/j.csbj.2024.04.058) \
+**Reading status:** Not started \
+**Roadmap:** [Phase 6](../roadmap.qmd#phase-6)
 
-Source: @gavriilidis2024. [DOI link](https://doi.org/10.1016/j.csbj.2024.04.058)
+Source: @gavriilidis2024
+
+Plan: read the abstract and introduction early for the overview, then come back to the technical sections after the earlier phases.
 
 ## Reading checklist
 
-- [ ] Read the abstract and introduction; learn unfamiliar terminology.
-- [ ] Understand the basic principles of perturbation modelling (Section 2).
-- [ ] Learn about the experimental technologies and datasets (Section 3).
-- [ ] Read the computational approaches (Section 4), noting prerequisites.
-- [ ] Study the evaluation and outlook (Sections 5–6).
-- [ ] Write a summary in my own words and record remaining questions.
+- [ ] Abstract and introduction; look up unfamiliar terms.
+- [ ] Basic principles of perturbation modelling (Section 2).
+- [ ] Experimental technologies and datasets (Section 3).
+- [ ] Computational approaches (Section 4), noting prerequisites.
+- [ ] Evaluation and outlook (Sections 5–6).
 
-## Notes
+## Biological background
 
-Not started.
+## Problem formulation
+
+## Prerequisites
+
+## Mathematical foundations
+
+## Computational method
+
+## My understanding
+
+## Questions and limitations
+
+## Possible exercises

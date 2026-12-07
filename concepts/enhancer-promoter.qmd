@@ -2,19 +2,30 @@
 title: "Enhancer–promoter interaction"
 ---
 
-**Status:** To study.
+**Status:** To study · **Roadmap:** [Phase 4](../roadmap.qmd#phase-4)
 
 ## Orientation
 
-Enhancers and promoters are regulatory DNA regions involved in controlling transcription.
+Enhancers and promoters are regulatory DNA regions. Enhancers can sit far from the genes they control and act through 3D contact.
 
 ## Learning checklist
 
-- [ ] What is a promoter? What is an enhancer?
-- [ ] What is the role of chromatin structure?
-- [ ] How does physical proximity differ from regulatory influence?
-- [ ] How might interaction prediction be formulated as a graph problem?
+- [ ] Promoters, enhancers and other cis-regulatory elements
+- [ ] Chromatin accessibility and ATAC-seq
+- [ ] 3D genome organization, DNA looping, Hi-C
+- [ ] Physical proximity vs. regulatory influence
+- [ ] Enhancer–gene association as graph link prediction
 
-## Personal notes
+## Reading
 
-To be added after studying this topic.
+- @schoenfelder2019
+- @fulco2019
+- @avsec2021
+
+## Exercise
+
+Represent enhancers and promoters as a bipartite graph and try distance-based link prediction as a baseline.
+
+## Notes
+
+Nothing yet.

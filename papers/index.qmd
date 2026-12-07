@@ -2,10 +2,76 @@
 title: "Reading List"
 ---
 
-Papers to read, with current status.
+Papers from the [roadmap](../roadmap.qmd), grouped by phase. ★ marks the first ten to read. Finished write-ups go in [Paper Comprehensions](comprehensions.qmd); new notes start from the [template](#template).
 
-| Paper | Year | Status |
-|---|---:|---|
-| [A mini-review on perturbation modelling across single-cell omic modalities](perturbation-review.qmd) | 2024 | Not started |
+Status: Not started · Reading · Done
 
-Finished write-ups go in [Paper Comprehensions](comprehensions.qmd).
+## Phase 1: Molecular biology
+
+| | Reading | Status |
+|:-:|---|---|
+| ★ | @alberts2002, ch. 6 *How Cells Read the Genome* | Not started |
+| ★ | @alberts2002, ch. 7 *Control of Gene Expression* | Not started |
+
+## Phase 2: Gene regulatory networks
+
+| | Reading | Status |
+|:-:|---|---|
+| ★ | @shenorr2002 Network motifs in *E. coli* | Not started |
+| ★ | @alon2007 Network motifs: theory and experiments | Not started |
+| | @huynhthu2010 GENIE3 | Not started |
+
+## Phase 3: TF–DNA binding
+
+| | Reading | Status |
+|:-:|---|---|
+| ★ | @stormo2000 DNA binding sites | Not started |
+| | @alipanahi2015 DeepBind | Not started |
+| | @zhou2015 DeepSEA | Not started |
+
+## Phase 4: Enhancer–promoter interactions
+
+| | Reading | Status |
+|:-:|---|---|
+| | @schoenfelder2019 Long-range enhancer–promoter contacts | Not started |
+| | @fulco2019 Activity-by-contact model | Not started |
+| | @avsec2021 Enformer | Not started |
+
+## Phase 5: Single-cell data
+
+| | Reading | Status |
+|:-:|---|---|
+| ★ | @luecken2019 scRNA-seq best practices | Not started |
+| | @heumos2023 Best practices across modalities | Not started |
+
+## Phase 6: Perturbation modelling
+
+| | Reading | Status |
+|:-:|---|---|
+| ★ | @dixit2016 Perturb-seq | Not started |
+| | @aibar2017 SCENIC | Not started |
+| | @lotfollahi2019 scGen | Not started |
+| | @kamimoto2023 CellOracle | Not started |
+| | @bravo2023 SCENIC+ | Not started |
+| ★ | @roohani2023 GEARS | Not started |
+| ★ | @bunne2023 CellOT | Not started |
+| ★ | @gavriilidis2024 [Perturbation modelling mini-review](perturbation-review.qmd) | Not started |
+| | @ahlmanneltze2025 Deep learning vs. linear baselines | Not started |
+
+## Phase 7: Protein–protein binding
+
+| | Reading | Status |
+|:-:|---|---|
+| | @jones1996 Principles of protein–protein interactions | Not started |
+| | @jumper2021 AlphaFold | Not started |
+| | @ganea2022 EquiDock | Not started |
+
+## Maths reference
+
+| | Reading | Status |
+|:-:|---|---|
+| | @peyre2019 Computational Optimal Transport | Not started |
+
+## Note template {#template}
+
+Copy `papers/_template.qmd` to a new file, fill in the header and add a row link above. Sections get filled in gradually as I read.

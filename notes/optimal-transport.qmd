@@ -16,4 +16,6 @@ For $\varepsilon>0$, add $\varepsilon\sum_{ij}P_{ij}(\log P_{ij}-1)$, with $0\lo
 
 Take $a=b=(1/2,1/2)$ and $C=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$. The diagonal plan transports all mass at zero cost. Entropic regularization spreads some mass off the diagonal.
 
-In perturbation modelling, the marginals describe populations of cells. Matching these populations is not by itself proof of an individual causal trajectory.
+In perturbation modelling, the marginals describe populations of cells. Matching these populations is not by itself proof of an individual causal trajectory. CellOT [@bunne2023] learns such maps with neural networks.
+
+Reference: @peyre2019.

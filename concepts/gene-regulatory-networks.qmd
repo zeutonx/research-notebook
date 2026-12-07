@@ -2,19 +2,36 @@
 title: "Gene regulatory networks"
 ---
 
-**Status:** To study.
+**Status:** To study · **Roadmap:** [Phase 2](../roadmap.qmd#phase-2)
 
 ## Orientation
 
-A gene regulatory network represents how genes or transcription factors influence the expression of other genes.
+A gene regulatory network represents how genes or transcription factors influence the expression of other genes. Edges are directed and signed: activation or repression.
 
 ## Learning checklist
 
-- [ ] What is a gene? What is a transcription factor?
-- [ ] How do activation and repression differ?
-- [ ] How can a directed graph represent regulatory relationships?
-- [ ] How are regulatory networks inferred from data?
+- [ ] Directed and signed graphs; activation vs. repression
+- [ ] Feedback and feedforward loops; network motifs
+- [ ] ODE models and Hill functions
+- [ ] Boolean networks
+- [ ] Inferring networks from expression data (GENIE3)
 
-## Personal notes
+## Model
 
-To be added after studying this topic.
+$$\frac{dx_i}{dt}=f_i(x_1,\ldots,x_n)-\gamma_i x_i$$
+
+$x_i$: amount of gene product; $f_i$: production and regulation; $\gamma_i$: degradation rate.
+
+## Reading
+
+- @shenorr2002
+- @alon2007
+- @huynhthu2010
+
+## Exercise
+
+Simulate a three-gene feedforward loop with ODEs in Python.
+
+## Notes
+
+Nothing yet.
