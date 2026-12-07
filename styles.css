@@ -14,3 +14,7 @@ pre.sourceCode { border: 1px solid #383838; border-radius: 4px; }
 .sidebar-item { font-size: .88rem; }
 .sidebar-item a, .sidebar-item-text { line-height: 1.35; }
 .sidebar-item-container { padding-top: .1rem; padding-bottom: .1rem; }
+#TOC, #quarto-margin-sidebar { font-size: .85rem; }
+#TOC ul li a, #TOC .nav-link { line-height: 1.35; padding-top: .15rem; padding-bottom: .15rem; }
+#toc-title { font-size: .85rem; }
+.quarto-margin-sidebar .toc-actions { font-size: .8rem; }

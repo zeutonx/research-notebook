@@ -13,7 +13,7 @@ Main path:
 
 Protein–protein binding (phase 7) runs in parallel and isn't a prerequisite for the rest.
 
-## Phase 1: Molecular biology foundations {#phase-1}
+## 1. Molecular biology {#phase-1}
 
 **Time:** 2–3 weeks · **Concept page:** [Molecular biology foundations](concepts/molecular-biology.qmd)
 
@@ -28,7 +28,7 @@ The 4th edition is free on [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/N
 
 **Done when** I can explain how a gene is expressed, what regulates it and how an intervention changes its expression.
 
-## Phase 2: Gene regulatory networks {#phase-2}
+## 2. Regulatory networks {#phase-2}
 
 **Time:** 2–3 weeks · **Concept page:** [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
 
@@ -46,7 +46,7 @@ $$\frac{dx_i}{dt}=f_i(x_1,\ldots,x_n)-\gamma_i x_i.$$
 
 **Exercise:** simulate a three-gene feedforward loop with ODEs in Python.
 
-## Phase 3: TF–DNA binding {#phase-3}
+## 3. TF–DNA binding {#phase-3}
 
 **Time:** 2 weeks · **Concept page:** [TF–DNA binding](concepts/tf-dna-binding.qmd)
 
@@ -66,7 +66,7 @@ This pulls in likelihood ratios, information theory and classification.
 
 **Exercise:** implement a PWM and score DNA sequences with it, before looking at DeepBind.
 
-## Phase 4: Enhancer–promoter interactions {#phase-4}
+## 4. Enhancer–promoter {#phase-4}
 
 **Time:** 2 weeks · **Concept page:** [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd)
 
@@ -80,7 +80,7 @@ Cis-regulatory elements, chromatin accessibility, 3D genome organization, DNA lo
 
 **Exercise:** model enhancers and promoters as a bipartite graph and try distance-based link prediction as a baseline.
 
-## Phase 5: Gene expression and single-cell data {#phase-5}
+## 5. Single-cell data {#phase-5}
 
 **Time:** 3 weeks · **Concept page:** [Gene expression and single-cell data](concepts/gene-expression.qmd)
 
@@ -97,7 +97,7 @@ Tools: NumPy, pandas, AnnData, Scanpy, Matplotlib.
 
 **Exercise:** load a public dataset in Scanpy, then normalize, run PCA, cluster and plot a UMAP, and work out what the cell populations are.
 
-## Phase 6: Single-cell perturbation modelling {#phase-6}
+## 6. Perturbation modelling {#phase-6}
 
 **Time:** 4–6 weeks · **Concept page:** [Single-cell perturbation modelling](concepts/perturbation-modelling.qmd)
 
@@ -117,7 +117,7 @@ CRISPR and Perturb-seq, interventions, counterfactual prediction, VAEs, GRN infe
 
 Read the abstract and introduction of the 2024 review early for the overview, and come back to its technical sections after the prerequisites. CellOT and GEARS are the closest to my maths interests. The 2025 paper is a useful check on assuming bigger models predict better.
 
-## Phase 7: Protein–protein binding and geometric deep learning {#phase-7}
+## 7. Protein binding {#phase-7}
 
 **Time:** 3–4 weeks · parallel branch · **Concept page:** [Protein–protein binding](concepts/protein-protein.qmd)
 
@@ -131,7 +131,7 @@ Amino acids, primary to quaternary structure, folding, binding interfaces, molec
 
 **Exercise:** represent a protein structure as a graph of residues and check how the representation changes under rotations and translations.
 
-## Maths alongside {#maths}
+## Maths {#maths}
 
 | Maths | Where it shows up |
 |---|---|
@@ -146,7 +146,7 @@ Amino acids, primary to quaternary structure, folding, binding interfaces, molec
 
 Reference for optimal transport: @peyre2019. Notes go in [Mathematical notes](notes/index.qmd).
 
-## Six-month schedule {#schedule}
+## Schedule {#schedule}
 
 | | M1 | M2 | M3 | M4 | M5 | M6 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
