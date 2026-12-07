@@ -4,8 +4,6 @@
 h1, h2, h3 { letter-spacing: -0.02em; }
 h1 { font-weight: 600; }
 h2 { margin-top: 2rem; border-bottom: 1px solid #383838; padding-bottom: .4rem; }
-.sidebar-item { font-size: .92rem; }
-.sidebar-item a { line-height: 1.5; }
 .sidebar-item .active { font-weight: 600; }
 .quarto-title-meta, .muted { color: #b5b5b5; font-size: .9rem; }
 main a:not(.anchorjs-link) { text-underline-offset: .18em; }
@@ -13,3 +11,6 @@ main a:focus-visible { outline: 2px solid #a9bcd0; outline-offset: 3px; }
 .table { --bs-table-bg: transparent; }
 pre.sourceCode { border: 1px solid #383838; border-radius: 4px; }
 .nav-footer { border-top: 1px solid #383838; }
+.sidebar-item { font-size: .88rem; }
+.sidebar-item a, .sidebar-item-text { line-height: 1.35; }
+.sidebar-item-container { padding-top: .1rem; padding-bottom: .1rem; }

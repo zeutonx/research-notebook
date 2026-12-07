@@ -32,38 +32,50 @@ website:
         href: https://github.com/zeutonx/research-notebook
   sidebar:
     style: docked
+    collapse-level: 1
     contents:
       - text: Overview
         href: index.qmd
       - text: Roadmap
         href: roadmap.qmd
-      - section: Research
+      - text: Research
+        href: research/index.qmd
+      - section: Concepts
+        href: concepts/index.qmd
         contents:
-          - research/index.qmd
-      - section: Concepts Along the Way
+          - text: Molecular biology
+            href: concepts/molecular-biology.qmd
+          - text: Regulatory networks
+            href: concepts/gene-regulatory-networks.qmd
+          - text: TF–DNA binding
+            href: concepts/tf-dna-binding.qmd
+          - text: Enhancer–promoter
+            href: concepts/enhancer-promoter.qmd
+          - text: Single-cell data
+            href: concepts/gene-expression.qmd
+          - text: Perturbation modelling
+            href: concepts/perturbation-modelling.qmd
+          - text: Protein binding
+            href: concepts/protein-protein.qmd
+      - section: Reading list
+        href: papers/index.qmd
         contents:
-          - concepts/index.qmd
-          - concepts/molecular-biology.qmd
-          - concepts/gene-regulatory-networks.qmd
-          - concepts/tf-dna-binding.qmd
-          - concepts/enhancer-promoter.qmd
-          - concepts/gene-expression.qmd
-          - concepts/perturbation-modelling.qmd
-          - concepts/protein-protein.qmd
-      - section: Reading List
-        contents:
-          - papers/index.qmd
-          - papers/perturbation-review.qmd
-          - papers/comprehensions.qmd
+          - text: Perturbation review
+            href: papers/perturbation-review.qmd
+          - text: Comprehensions
+            href: papers/comprehensions.qmd
       - section: Projects
+        href: projects/index.qmd
         contents:
-          - projects/index.qmd
-          - projects/virtual-knockout.qmd
-      - section: Mathematical Notes
+          - text: Virtual knockout
+            href: projects/virtual-knockout.qmd
+      - section: Maths notes
+        href: notes/index.qmd
         contents:
-          - notes/index.qmd
-          - notes/optimal-transport.qmd
-          - notes/graph-learning.qmd
+          - text: Optimal transport
+            href: notes/optimal-transport.qmd
+          - text: Graph learning
+            href: notes/graph-learning.qmd
   page-footer:
     left: "Research Notebook · Abhinaash Tiwari"
     right: "[Personal website](https://abhinaash.com.np/) · [GitHub](https://github.com/zeutonx)"
