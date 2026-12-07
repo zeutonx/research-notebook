@@ -5,39 +5,36 @@ page-layout: article
 ---
 
 ::: {.muted}
-Abhinaash Tiwari · Research documentation
+Abhinaash Tiwari · Learning journal
 :::
 
-This notebook documents my exploration of mathematical optimization, computational optimal transport and geometric deep learning, with an initial focus on gene regulation and single-cell perturbation modelling.
+I am beginning to explore computational biology, particularly gene regulation and single-cell perturbation modelling, from a mathematical and computational perspective.
 
-It contains mathematical notes, paper comprehensions, research questions and computational experiments. For my academic profile and longer essays, see my [personal website](https://abhinaash.com.np/).
+This notebook is a place to organize learning material, document concepts as I study them, keep track of papers and eventually develop computational projects. I have not yet formulated a research question.
 
-## Research interests
+## Areas of interest
 
 - Mathematical optimization
 - Computational optimal transport
 - Geometric deep learning
-- Computational biology and single-cell modelling
+- Computational biology
 
-## Current topics
+## Starting points
 
-::: {.research-topics}
-- [Gene regulatory networks](concepts/gene-regulatory-networks.qmd) — signed graphs, causal interactions and network inference.
-- [TF–DNA binding](concepts/tf-dna-binding.qmd) — sequence motifs and context-dependent binding prediction.
-- [Gene expression prediction](concepts/gene-expression.qmd) — regression, generative models and transport of cell states.
-- [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd) — regulatory links, genomic distance and graph learning.
-- [Protein–protein binding](concepts/protein-protein.qmd) — molecular interfaces and equivariant representation learning.
-:::
+The following topics are on my learning list. The linked pages are starter study guides, not completed personal notes.
 
-## Selected entries
+- [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
+- [TF–DNA binding](concepts/tf-dna-binding.qmd)
+- [Gene expression prediction](concepts/gene-expression.qmd)
+- [Enhancer–promoter interaction](concepts/enhancer-promoter.qmd)
+- [Protein–protein binding](concepts/protein-protein.qmd)
 
-| Entry | Type |
-|---|---|
-| [Single-cell perturbation modelling (2024)](papers/perturbation-review.qmd) | Paper comprehension |
-| [Graph-informed optimal transport](research/graph-optimal-transport.qmd) | Research proposal |
-| [Virtual gene knockout](projects/virtual-knockout.qmd) | Synthetic experiment |
-| [Optimal transport](notes/optimal-transport.qmd) | Mathematical note |
+## Notebook
 
-## Research approach
+- [Reading list](papers/index.qmd) — papers to study.
+- [Paper comprehensions](papers/comprehensions.qmd) — to be added after reading.
+- [Mathematical notes](notes/index.qmd) — foundations to revisit as needed.
+- [Projects](projects/index.qmd) — possible learning exercises, not completed work.
+- [Research](research/index.qmd) — reserved for future research questions.
 
-The notebook distinguishes published findings from hypotheses and synthetic experiments. The proposed models are not yet validated on biological data. See the [research agenda](research/index.qmd) for open questions and planned evaluations.
+For my academic profile and mathematical essays, see my [personal website](https://abhinaash.com.np/).

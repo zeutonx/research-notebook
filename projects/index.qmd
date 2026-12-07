@@ -1,10 +1,11 @@
 ---
-title: "Computational Projects"
+title: "Projects"
 ---
 
-| Project | Status | Mathematical tools |
-|---|---|---|
-| [Virtual gene knockout](virtual-knockout.qmd) | Synthetic experiment | Directed graphs, structural equations |
-| [Graph-informed transport](../research/graph-optimal-transport.qmd) | Proposed | Convex optimization, OT, graph Laplacians |
+No personal computational projects have been completed yet.
 
-Code and tests are in the [repository](https://github.com/zeutonx/research-notebook). No real-data results have been produced yet.
+## Starter exercises
+
+- [Virtual gene knockout](virtual-knockout.qmd) — an AI-prepared synthetic example available for future study. Not yet attempted by me.
+
+Future project entries will document the problem, implementation, experiments and what I learned.

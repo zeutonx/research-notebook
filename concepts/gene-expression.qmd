@@ -2,14 +2,19 @@
 title: "Gene expression prediction"
 ---
 
-## Biological question
+**Status:** To study.
 
-How does a gene expression profile change after an intervention? Single-cell data commonly provide populations rather than paired before/after measurements of the same cell.
+## Orientation
 
-## Mathematical representation
+Gene expression describes the production of RNA or other gene products. Expression prediction asks how expression varies with biological conditions.
 
-For cell state $x$, intervention $p$, and covariates $c$, seek a mapping $T_\theta(x,p,c)$ or conditional distribution $P_\theta(y\mid x,p,c)$. A mean-shift baseline predicts $x+\widehat\delta_p$. A distributional model can minimize a discrepancy such as MMD or a Wasserstein distance.
+## Learning checklist
 
-## Evaluation design
+- [ ] What is gene expression and how is it measured?
+- [ ] What is single-cell RNA sequencing?
+- [ ] What is a genetic or chemical perturbation?
+- [ ] How do regression and distribution prediction differ?
 
-Hold out perturbation identities, fit preprocessing on training data and compare against no-change and mean-response baselines. Report error in mean expression changes and distributional discrepancy separately. Read the review's discussion of GEARS and CellOT [@gavriilidis2024].
+## Personal notes
+
+To be added after studying this topic.

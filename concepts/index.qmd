@@ -2,12 +2,14 @@
 title: "Concepts Along the Way"
 ---
 
-Five biological prediction problems provide the initial scope. Each note separates the biological object, the mathematical representation and a plausible evaluation protocol.
+These are initial topics to study. Each page contains a short orientation and questions to investigate; none is marked as mastered.
 
-- [Gene regulatory networks](gene-regulatory-networks.qmd)
-- [TF–DNA binding](tf-dna-binding.qmd)
-- [Gene expression prediction](gene-expression.qmd)
-- [Enhancer–promoter interaction](enhancer-promoter.qmd)
-- [Protein–protein binding](protein-protein.qmd)
+| Concept | Status |
+|---|---|
+| [Gene regulatory networks](gene-regulatory-networks.qmd) | To study |
+| [TF–DNA binding](tf-dna-binding.qmd) | To study |
+| [Gene expression prediction](gene-expression.qmd) | To study |
+| [Enhancer–promoter interaction](enhancer-promoter.qmd) | To study |
+| [Protein–protein binding](protein-protein.qmd) | To study |
 
-Physical binding is not equivalent to functional regulation; correlation is not causal evidence. These distinctions matter when combining modalities into one model.
+Personal notes will be added as I work through the material.

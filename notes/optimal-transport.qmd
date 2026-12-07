@@ -2,6 +2,8 @@
 title: "Optimal transport: the discrete problem"
 ---
 
+**Status:** AI-prepared reference material for future study; not a completed personal note.
+
 For discrete probability vectors $a\in\mathbb R^m$ and $b\in\mathbb R^n$, a transport plan $P\ge0$ satisfies $P\mathbf1_n=a$ and $P^\top\mathbf1_m=b$. Given a cost matrix $C$, solve
 
 $$\min_{P\ge0}\langle C,P\rangle \quad \text{subject to }P\mathbf1_n=a,\ P^\top\mathbf1_m=b.$$

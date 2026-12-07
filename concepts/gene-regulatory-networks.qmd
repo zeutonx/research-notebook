@@ -2,22 +2,19 @@
 title: "Gene regulatory networks"
 ---
 
-## Biological question
+**Status:** To study.
 
-Which genes or transcription factors regulate other genes, under a specified cellular context?
+## Orientation
 
-## Mathematical representation
+A gene regulatory network represents how genes or transcription factors influence the expression of other genes.
 
-Let $G=(V,E)$ be a directed graph and $W_{ij}$ represent the effect of regulator $j$ on target $i$. A positive entry suggests activation and a negative entry repression. A simple dynamical model is
+## Learning checklist
 
-$$\dot x = -Dx + f(Wx+b),$$
+- [ ] What is a gene? What is a transcription factor?
+- [ ] How do activation and repression differ?
+- [ ] How can a directed graph represent regulatory relationships?
+- [ ] How are regulatory networks inferred from data?
 
-where $D$ is a positive diagonal degradation matrix and $f$ is a nonlinear response function. This is a modelling abstraction, not a universal kinetic law.
+## Personal notes
 
-## Inference
-
-A sparse linear baseline estimates $W$ by minimizing $\|X-YW^\top\|_F^2+\lambda\|W\|_1$ for appropriately aligned target and predictor matrices $X,Y$. Observational data alone generally cannot identify causal direction.
-
-## Computational direction
-
-Compare sparse regression, tree-based inference and graph models using intervention-supported edges where available; report precision–recall and perturbation response error. Review CellOracle, SCENIC+ and GenKI in @gavriilidis2024, section 4.4.
+To be added after studying this topic.

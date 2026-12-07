@@ -2,14 +2,19 @@
 title: "Protein–protein binding"
 ---
 
-## Biological question
+**Status:** To study.
 
-Do two proteins physically interact, and which residues form an interface? Interaction classification, interface prediction and affinity estimation are different tasks.
+## Orientation
 
-## Mathematical representation
+Proteins can physically interact through molecular interfaces, affecting cellular functions.
 
-Represent a protein as a residue graph with spatial coordinates $r_i\in\mathbb R^3$ and residue features. For scalar binding predictions, a model should be invariant to common rigid rotations and translations of the input structures. Coordinate-valued outputs may instead require equivariance.
+## Learning checklist
 
-## Evaluation design
+- [ ] What are amino acids and protein structures?
+- [ ] What is a binding interface?
+- [ ] How do binding prediction and affinity estimation differ?
+- [ ] Why might geometric representation learning be useful?
 
-Use family- or sequence-cluster-level holdouts to reduce homology leakage. Evaluate classification or affinity with task-appropriate metrics. A physical interaction need not imply a direct regulatory edge. This topic is an extension beyond the central scope of the uploaded perturbation review.
+## Personal notes
+
+To be added after studying this topic.

@@ -1,24 +1,32 @@
 # Research Notebook
 
-A Quarto research documentation website by Abhinaash Tiwari, separate from [abhinaash.com.np](https://abhinaash.com.np/). Initial focus: gene regulation, mathematical optimization, optimal transport and geometric deep learning.
+A beginner's learning journal for computational biology, gene regulation, and single-cell perturbation modelling, connected to mathematical optimization, optimal transport and geometric deep learning.
+
+The website is built with Quarto. It is separate from [abhinaash.com.np](https://abhinaash.com.np/).
+
+## Current status
+
+- Learning the foundational concepts.
+- Initial paper on the reading list; no completed paper comprehensions yet.
+- No research question formulated yet.
+- No completed personal computational projects or biological results.
+
+The initial study guides and synthetic starter example were prepared with AI assistance. They are reference material, not evidence of completed reading, research, or independently authored experiments.
 
 ## Preview locally
 
-Install [Quarto](https://quarto.org/docs/get-started/) and run `quarto preview` at the repository root. `quarto render` builds `_site/`. Python 3.10+ is sufficient to run the synthetic experiment and tests; no dependencies or data downloads are required for the website.
+Install [Quarto](https://quarto.org/docs/get-started/) and run `quarto preview` in the repository root. `quarto render` builds `_site/`.
 
+The supplied synthetic example can be explored using Python 3.10+:
 ```bash
 python -m unittest discover -s tests -v
 python experiments/grn.py --gene A --dose -1
 ```
 
-## Publish on GitHub Pages
+## Publish
 
-Under **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source. Under **Actions**, run the `Render and deploy Quarto site` workflow if the first push did not deploy successfully. The workflow tests the example, renders Quarto, and deploys `_site/`. Check the deployed URL in the Pages settings. Do not copy the personal site's CNAME file.
+In Settings → Pages, choose GitHub Actions. The workflow renders and deploys the site from main. See the Actions tab for its status.
 
-## Add an entry
+## Adding notes
 
-Create a `.qmd` file in `concepts/`, `papers/`, `projects/`, `notes/` or `research/`. Give it YAML front matter with a title, add it to the corresponding sidebar in `_quarto.yml`, and link it from that section's `index.qmd`. Use `$...$` and `$$...$$` for mathematics. Add BibTeX records to `references.bib` and cite using `@key`. Push changes to `main` for automatic publication.
-
-## Research integrity
-
-Reading notes are summaries, proposals are hypotheses and toy experiments are labelled as synthetic. The original review is cited by DOI, not redistributed. Real-data comparisons remain future work.
+Create a .qmd page and link it in the section index and _quarto.yml. Record actual progress as it happens. Keep reading lists separate from completed summaries, and distinguish exercises from completed research.
