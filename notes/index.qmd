@@ -1,0 +1,8 @@
+---
+title: "Mathematical Notes"
+---
+
+- [Optimal transport: the discrete problem](optimal-transport.qmd)
+- [Graph learning: message passing and Laplacians](graph-learning.qmd)
+
+These are foundational notes, with a focus on definitions and derivations relevant to perturbation prediction.

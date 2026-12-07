@@ -1,0 +1,17 @@
+---
+title: "Optimal transport: the discrete problem"
+---
+
+For discrete probability vectors $a\in\mathbb R^m$ and $b\in\mathbb R^n$, a transport plan $P\ge0$ satisfies $P\mathbf1_n=a$ and $P^\top\mathbf1_m=b$. Given a cost matrix $C$, solve
+
+$$\min_{P\ge0}\langle C,P\rangle \quad \text{subject to }P\mathbf1_n=a,\ P^\top\mathbf1_m=b.$$
+
+## Entropic regularization
+
+For $\varepsilon>0$, add $\varepsilon\sum_{ij}P_{ij}(\log P_{ij}-1)$, with $0\log0=0$. The strictly convex regularizer selects a unique optimal plan when the feasible set is nonempty. For finite costs and positive marginals, Sinkhorn scaling computes the regularized solution using $K_{ij}=\exp(-C_{ij}/\varepsilon)$.
+
+## Example
+
+Take $a=b=(1/2,1/2)$ and $C=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$. The diagonal plan transports all mass at zero cost. Entropic regularization spreads some mass off the diagonal.
+
+In perturbation modelling, the marginals describe populations of cells. Matching these populations is not by itself proof of an individual causal trajectory.

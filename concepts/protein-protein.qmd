@@ -1,0 +1,15 @@
+---
+title: "Protein–protein binding"
+---
+
+## Biological question
+
+Do two proteins physically interact, and which residues form an interface? Interaction classification, interface prediction and affinity estimation are different tasks.
+
+## Mathematical representation
+
+Represent a protein as a residue graph with spatial coordinates $r_i\in\mathbb R^3$ and residue features. For scalar binding predictions, a model should be invariant to common rigid rotations and translations of the input structures. Coordinate-valued outputs may instead require equivariance.
+
+## Evaluation design
+
+Use family- or sequence-cluster-level holdouts to reduce homology leakage. Evaluate classification or affinity with task-appropriate metrics. A physical interaction need not imply a direct regulatory edge. This topic is an extension beyond the central scope of the uploaded perturbation review.

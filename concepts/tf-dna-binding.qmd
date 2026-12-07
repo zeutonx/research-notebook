@@ -1,0 +1,15 @@
+---
+title: "TF–DNA binding"
+---
+
+## Biological question
+
+Does a transcription factor bind a genomic region in a particular cellular context? DNA sequence motifs matter, but accessibility and cofactors also affect binding.
+
+## Mathematical representation
+
+Encode a DNA sequence $s\in\{A,C,G,T\}^L$ as a matrix $X\in\{0,1\}^{L\times4}$. Learn a classifier $p_\theta(y=1\mid X,c)$, where $c$ can include chromatin accessibility. A motif baseline uses a position-weight matrix; a convolutional model learns local patterns.
+
+## Evaluation design
+
+Use documented binding assays, matched negatives, chromosome-level held-out regions, and area under the precision–recall curve. Avoid overlap leakage from nearby windows. This task predicts binding, not necessarily gene activation or repression.

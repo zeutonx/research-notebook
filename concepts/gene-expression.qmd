@@ -1,0 +1,15 @@
+---
+title: "Gene expression prediction"
+---
+
+## Biological question
+
+How does a gene expression profile change after an intervention? Single-cell data commonly provide populations rather than paired before/after measurements of the same cell.
+
+## Mathematical representation
+
+For cell state $x$, intervention $p$, and covariates $c$, seek a mapping $T_\theta(x,p,c)$ or conditional distribution $P_\theta(y\mid x,p,c)$. A mean-shift baseline predicts $x+\widehat\delta_p$. A distributional model can minimize a discrepancy such as MMD or a Wasserstein distance.
+
+## Evaluation design
+
+Hold out perturbation identities, fit preprocessing on training data and compare against no-change and mean-response baselines. Report error in mean expression changes and distributional discrepancy separately. Read the review's discussion of GEARS and CellOT [@gavriilidis2024].

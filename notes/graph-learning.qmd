@@ -1,0 +1,17 @@
+---
+title: "Graph learning: message passing and Laplacians"
+---
+
+A message-passing layer updates node features using neighbor messages:
+
+$$h_i^{(k+1)}=\phi_k\left(h_i^{(k)},\operatorname{AGG}_{j\in\mathcal N(i)}\psi_k(h_i^{(k)},h_j^{(k)},e_{ji})\right).$$
+
+A permutation-invariant aggregator (sum or mean) gives the layer an appropriate graph relabeling symmetry when weights are shared.
+
+## Laplacian quadratic form
+
+For a symmetric nonnegative adjacency matrix $A$, let $D_{ii}=\sum_j A_{ij}$ and $L=D-A$. Then
+
+$$z^\top Lz=\frac12\sum_{i,j}A_{ij}(z_i-z_j)^2\ge0.$$
+
+This identity follows by expanding the squared differences and using symmetry. It explains the smoothness penalty used in the [graph-informed transport proposal](../research/graph-optimal-transport.qmd). A signed or directed regulatory graph needs additional care; the identity assumes symmetric nonnegative weights.

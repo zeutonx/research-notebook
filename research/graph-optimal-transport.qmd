@@ -1,0 +1,31 @@
+---
+title: "Graph-informed optimal transport for perturbation prediction"
+---
+
+::: {.callout-note}
+This is a proposed research question, not a verified novel contribution or completed study.
+:::
+
+## Mathematical formulation
+
+Let $\mu$ and $\nu$ be distributions of control and perturbed cell expression vectors in $\mathbb R^d$. For a nonnegative symmetric gene graph with Laplacian $L$, define
+
+$$c_\lambda(x,y)=(x-y)^\top(I+\lambda L)(x-y),\qquad \lambda\ge0.$$
+
+The transport objective is
+
+$$\inf_{\gamma\in\Pi(\mu,\nu)}\int c_\lambda(x,y)\,d\gamma(x,y).$$
+
+Because $L$ is positive semidefinite, $I+\lambda L$ is positive definite. The cost is squared Euclidean distance after a linear transformation, so the novelty, if any, must lie in the modelling and evaluation rather than simply changing the metric. A symmetrized graph sacrifices regulatory direction and sign.
+
+## Prediction protocol
+
+Learn a perturbation-conditioned transport map using measured training interventions. For unseen interventions, do not compute a coupling to the held-out measured target cells as part of prediction. Such a coupling is only an oracle diagnostic.
+
+## Experiments
+
+Compare no-change, mean-shift, linear regression and Euclidean transport baselines against the graph-based cost. Select a documented dataset from [scPerturb](https://projects.sanderlab.org/scperturb/). Hold out perturbation identities and fit preprocessing on training data only. Evaluate mean-change RMSE, correlation and distributional discrepancy; test graph randomization and regularization sensitivity.
+
+## Motivation
+
+The review describes CellOT's transport maps and GEARS' graph-based prediction [@gavriilidis2024, section 4.5]. The combined graph cost above is a proposed extension, not a method attributed to those authors.

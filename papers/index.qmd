@@ -1,0 +1,11 @@
+---
+title: "Paper Comprehensions"
+---
+
+Reading notes emphasize problem formulation, mathematical structure, assumptions, limitations and reproduction ideas.
+
+| Paper | Year | Status |
+|---|---:|---|
+| [A mini-review on perturbation modelling across single-cell omic modalities](perturbation-review.qmd) | 2024 | Initial reading note |
+
+New notes can be added as individual `.qmd` files and linked in `_quarto.yml`.

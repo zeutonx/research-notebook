@@ -1,0 +1,21 @@
+---
+title: "Research agenda"
+---
+
+## Main question
+
+Can optimization and graph-informed learning improve predictions of single-cell responses to interventions while preserving interpretable regulatory structure?
+
+The initial direction connects three mathematical themes: optimization, optimal transport and geometric deep learning. The five biological concepts form a knowledge base rather than five claims of active research results.
+
+## Proposed direction
+
+[Graph-informed optimal transport](graph-optimal-transport.qmd) is the first research hypothesis. Begin with simple baselines and transparent evaluation, then introduce graph regularization only if the comparison is meaningful.
+
+## Milestones
+
+- [x] Initial literature review and synthetic graph experiment.
+- [ ] Reproduce mean-response and linear prediction baselines on a documented public dataset.
+- [ ] Implement Euclidean and graph-informed transport costs.
+- [ ] Evaluate on held-out interventions and conduct graph randomization ablations.
+- [ ] Document results, failures and limitations.

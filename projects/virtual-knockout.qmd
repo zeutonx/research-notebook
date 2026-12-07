@@ -1,0 +1,31 @@
+---
+title: "Virtual gene knockout: a four-node model"
+---
+
+A synthetic directed acyclic graph describes four genes A, B, C and D. Expression changes propagate according to $\delta_i=\sum_j W_{ij}\delta_j$ except for an intervened gene, whose change is clamped to the specified dose. The control expression of each gene is normalized to 1.
+
+$$W=\begin{pmatrix}0&0&0&0\\.55&0&0&0\\-.35&.40&0&0\\0&.30&.50&0\end{pmatrix}.$$
+
+## Reproduce the example
+
+From the repository root run:
+
+```bash
+python experiments/grn.py --gene A --dose -1
+python -m unittest discover -s tests -v
+```
+
+A complete knockout of A gives $\delta_A=-1$, $\delta_B=-.55$, $\delta_C=.13$ and $\delta_D=-.10$. The output expression levels are:
+
+| Gene | Control | Knockout A |
+|---|---:|---:|
+| A | 1 | 0.00 |
+| B | 1 | 0.45 |
+| C | 1 | 1.13 |
+| D | 1 | 0.90 |
+
+## Limitations
+
+All weights are synthetic and the model assumes a known acyclic network. It is an illustration of intervention propagation, not a calibrated model of a real gene or a biological conclusion.
+
+[Python implementation](https://github.com/zeutonx/research-notebook/blob/main/experiments/grn.py) · [Tests](https://github.com/zeutonx/research-notebook/blob/main/tests/test_grn.py)

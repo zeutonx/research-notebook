@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "concepts/*.qmd"
+    - "papers/*.qmd"
+    - "notes/*.qmd"
+    - "projects/*.qmd"
+    - "research/*.qmd"
+website:
+  title: "Research Notebook"
+  description: "Mathematical foundations, paper notes and computational experiments"
+  repo-url: https://github.com/zeutonx/research-notebook
+  repo-actions: [source, issue]
+  search: true
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research/index.qmd
+    right:
+      - text: Portfolio
+        href: https://abhinaash.com.np/
+      - icon: github
+        href: https://github.com/zeutonx/research-notebook
+  sidebar:
+    style: docked
+    contents:
+      - text: Overview
+        href: index.qmd
+      - section: Research
+        contents:
+          - research/index.qmd
+          - research/graph-optimal-transport.qmd
+      - section: Concepts Along the Way
+        contents:
+          - concepts/index.qmd
+          - concepts/gene-regulatory-networks.qmd
+          - concepts/tf-dna-binding.qmd
+          - concepts/gene-expression.qmd
+          - concepts/enhancer-promoter.qmd
+          - concepts/protein-protein.qmd
+      - section: Paper Comprehensions
+        contents:
+          - papers/index.qmd
+          - papers/perturbation-review.qmd
+      - section: Projects
+        contents:
+          - projects/index.qmd
+          - projects/virtual-knockout.qmd
+      - section: Mathematical Notes
+        contents:
+          - notes/index.qmd
+          - notes/optimal-transport.qmd
+          - notes/graph-learning.qmd
+  page-footer:
+    left: "Research Notebook · Abhinaash Tiwari"
+    right: "[Personal website](https://abhinaash.com.np/) · [GitHub](https://github.com/zeutonx)"
+format:
+  html:
+    theme: [darkly, theme.scss]
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: mathjax
+    anchor-sections: true
+bibliography: references.bib
+execute:
+  enabled: false

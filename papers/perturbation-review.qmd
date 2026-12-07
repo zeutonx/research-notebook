@@ -1,0 +1,53 @@
+---
+title: "Single-cell perturbation modelling across omic modalities"
+subtitle: "Paper comprehension · Gavriilidis et al. (2024)"
+---
+
+**Source:** Gavriilidis, G. I., Vasileiou, V., Orfanou, A., Ishaque, N., & Psomopoulos, F. (2024). A mini-review on perturbation modelling across single-cell omic modalities. *Computational and Structural Biotechnology Journal*, 23, 1886–1896. https://doi.org/10.1016/j.csbj.2024.04.058
+
+## Research problem
+
+Given measurements of cells before and/or after genetic or chemical interventions, how can computational models explain the response and predict interventions that have not been observed? Measurements are often destructive and unpaired; prediction at the distribution level is therefore important.
+
+## Four objectives (Section 2)
+
+1. Extrapolate and elucidate perturbations, including unseen molecular changes and perturbed phenotypes.
+2. Predict the mode of action of an intervention.
+3. Predict synergistic or antagonistic interactions among interventions.
+4. Infer chemical structural components from perturbational measurements.
+
+## Six model families (Section 4; Figure 1)
+
+| Family | Examples | Core idea |
+|---|---|---|
+| Shallow | scMAGeCK, SCEPTRE, Augur | Statistical inference, regression and classification |
+| Mixed ML | Milo, Mixscape, CINEMA-OT | Combine statistical and ML approaches; causal matching in CINEMA-OT |
+| Perturbation similarity | scPerturb, CaDRReS-Sc | Compare perturbation distributions or drug response profiles |
+| GRN-prioritising | CellOracle, SCENIC+, GenKI, RENGE | Regulatory structure and simulated interventions |
+| Complex generative | scGEN, GEARS, CellOT | Latent-space, graph or distributional prediction |
+| Foundation | Geneformer, scGPT, scFoundation | Transfer pretrained representations to downstream tasks |
+
+Figure 2 on printed page 1890 illustrates VAE latent representations, OT mapping of unpaired cell populations, GRN-guided knockouts and foundation models.
+
+## Models to study first
+
+- **CellOracle:** Integrates scRNA-seq and scATAC-seq to infer cluster-specific networks and simulate transcription factor perturbations.
+- **SCENIC+:** Infers enhancer-driven networks with accessibility, motif and expression information.
+- **GenKI:** Uses a variational graph autoencoder and compares latent distributions for wild-type and virtual knockout networks.
+- **GEARS:** Uses gene co-expression and Gene Ontology graphs to learn representations and predict genetic perturbation responses.
+- **CellOT:** Uses input-convex neural networks to learn transport maps between control and perturbed cell distributions.
+- **CINEMA-OT:** Combines confounder separation with entropically regularized OT for counterfactual matching.
+
+## Critical questions
+
+The review emphasizes lack of standardized benchmarks, interoperability and interpretability. Compare different model families only under aligned datasets, held-out conditions and metrics; a reported improvement in one paper is not proof of universal superiority.
+
+## My proposed follow-up (not a result of the review)
+
+Study graph-informed cost functions for transport-based prediction with perturbation-level train/test separation. Test whether graph geometry adds value over mean-shift, Euclidean OT and simple regression. Distinguish distribution alignment on measured perturbed cells from prediction when target cells are not available.
+
+The review is about perturbation modelling, not a comprehensive review of TF–DNA binding or protein–protein binding prediction.
+
+## Citation
+
+Reviewed source: @gavriilidis2024.

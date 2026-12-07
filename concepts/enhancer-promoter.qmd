@@ -1,0 +1,15 @@
+---
+title: "Enhancer–promoter interaction"
+---
+
+## Biological question
+
+Which enhancer regulates a target promoter in a specific cell type? Physical contact and regulatory influence are related but distinct.
+
+## Mathematical representation
+
+Use a bipartite graph $G=(E\cup P,\mathcal L)$ where $E$ represents enhancers and $P$ promoters. A link prediction model estimates $\Pr((e,p)\in\mathcal L\mid z_e,z_p,d_{ep})$, incorporating molecular features and genomic distance.
+
+## Evaluation design
+
+Start with a distance-only baseline, then incorporate accessibility or contact features. Use chromosome-level holdouts and distance-matched negatives. SCENIC+ connects enhancers to target genes through TF and accessibility information in the review [@gavriilidis2024, section 4.4].

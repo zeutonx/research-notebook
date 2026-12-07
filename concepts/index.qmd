@@ -1,0 +1,13 @@
+---
+title: "Concepts Along the Way"
+---
+
+Five biological prediction problems provide the initial scope. Each note separates the biological object, the mathematical representation and a plausible evaluation protocol.
+
+- [Gene regulatory networks](gene-regulatory-networks.qmd)
+- [TF–DNA binding](tf-dna-binding.qmd)
+- [Gene expression prediction](gene-expression.qmd)
+- [Enhancer–promoter interaction](enhancer-promoter.qmd)
+- [Protein–protein binding](protein-protein.qmd)
+
+Physical binding is not equivalent to functional regulation; correlation is not causal evidence. These distinctions matter when combining modalities into one model.
