@@ -2,11 +2,9 @@
 title: "Mathematical Notes"
 ---
 
-This section will collect personal mathematical notes as I study the prerequisites for computational biology.
+Maths prerequisites for the biology side of this notebook.
 
-## Starter reference material
-
-- [Optimal transport: the discrete problem](optimal-transport.qmd)
-- [Graph learning: message passing and Laplacians](graph-learning.qmd)
-
-The linked pages are AI-prepared study references, not completed personal notes. I will revise them with my own understanding as I work through the material.
+| Note | Status |
+|---|---|
+| [Optimal transport: the discrete problem](optimal-transport.qmd) | Draft |
+| [Graph learning: message passing and Laplacians](graph-learning.qmd) | Draft |

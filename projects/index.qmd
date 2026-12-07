@@ -2,10 +2,8 @@
 title: "Projects"
 ---
 
-No personal computational projects have been completed yet.
+Small computational exercises. Each entry covers the problem, the code, the results and what I took from it.
 
-## Starter exercises
-
-- [Virtual gene knockout](virtual-knockout.qmd) — an AI-prepared synthetic example available for future study. Not yet attempted by me.
-
-Future project entries will document the problem, implementation, experiments and what I learned.
+| Project | Status |
+|---|---|
+| [Virtual gene knockout](virtual-knockout.qmd) | Starter exercise, not yet worked through |

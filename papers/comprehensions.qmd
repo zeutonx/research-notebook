@@ -2,8 +2,6 @@
 title: "Paper Comprehensions"
 ---
 
-No completed paper comprehensions yet.
-
-As I finish reading papers, I will document what I understood, the mathematical methods, the assumptions, the limitations and the concepts I need to revisit.
+None yet. Each write-up will cover the main idea, the methods, assumptions, limitations and anything I need to go back to.
 
 For planned reading, see the [reading list](index.qmd).

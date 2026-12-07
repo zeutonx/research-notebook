@@ -2,7 +2,7 @@
 title: "Graph learning: message passing and Laplacians"
 ---
 
-**Status:** AI-prepared reference material for future study; not a completed personal note.
+**Status:** Draft. Reference notes to rework as I study.
 
 A message-passing layer updates node features using neighbor messages:
 
@@ -16,4 +16,4 @@ For a symmetric nonnegative adjacency matrix $A$, let $D_{ii}=\sum_j A_{ij}$ and
 
 $$z^\top Lz=\frac12\sum_{i,j}A_{ij}(z_i-z_j)^2\ge0.$$
 
-This identity follows by expanding the squared differences and using symmetry. It explains the smoothness penalty used in the graph-based modelling. A signed or directed regulatory graph needs additional care; the identity assumes symmetric nonnegative weights.
+This identity follows by expanding the squared differences and using symmetry. It is why $z^\top Lz$ is used as a smoothness penalty on graphs. A signed or directed regulatory graph needs additional care; the identity assumes symmetric nonnegative weights.

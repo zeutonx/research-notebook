@@ -2,7 +2,7 @@
 title: "Concepts Along the Way"
 ---
 
-These are initial topics to study. Each page contains a short orientation and questions to investigate; none is marked as mastered.
+Biology topics I'm working through. Each page has a short orientation and a checklist of questions.
 
 | Concept | Status |
 |---|---|
@@ -11,5 +11,3 @@ These are initial topics to study. Each page contains a short orientation and qu
 | [Gene expression prediction](gene-expression.qmd) | To study |
 | [Enhancer–promoter interaction](enhancer-promoter.qmd) | To study |
 | [Protein–protein binding](protein-protein.qmd) | To study |
-
-Personal notes will be added as I work through the material.

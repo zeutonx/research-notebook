@@ -2,7 +2,7 @@
 title: "Virtual gene knockout: a four-node model"
 ---
 
-**Status:** AI-prepared starter exercise; not yet attempted personally. The calculations below are illustrative synthetic outputs, not my research results.
+**Status:** Starter exercise, not yet worked through. All numbers come from a made-up toy model.
 
 A synthetic directed acyclic graph describes four genes A, B, C and D. Expression changes propagate according to $\delta_i=\sum_j W_{ij}\delta_j$ except for an intervened gene, whose change is clamped to the specified dose. The control expression of each gene is normalized to 1.
 

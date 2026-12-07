@@ -8,9 +8,9 @@ page-layout: article
 Abhinaash Tiwari · Learning journal
 :::
 
-I am beginning to explore computational biology, particularly gene regulation and single-cell perturbation modelling, from a mathematical and computational perspective.
+I'm learning computational biology, mainly gene regulation and single-cell perturbation modelling, coming at it from the maths side.
 
-This notebook is a place to organize learning material, document concepts as I study them, keep track of papers and eventually develop computational projects. I have not yet formulated a research question.
+I use it to keep track of what I'm reading, write up concepts as I learn them and work through small coding exercises. No research question yet.
 
 ## Areas of interest
 
@@ -21,7 +21,7 @@ This notebook is a place to organize learning material, document concepts as I s
 
 ## Starting points
 
-The following topics are on my learning list. The linked pages are starter study guides, not completed personal notes.
+Topics on my list. Each page is a short orientation plus questions to answer.
 
 - [Gene regulatory networks](concepts/gene-regulatory-networks.qmd)
 - [TF–DNA binding](concepts/tf-dna-binding.qmd)
@@ -31,10 +31,10 @@ The following topics are on my learning list. The linked pages are starter study
 
 ## Notebook
 
-- [Reading list](papers/index.qmd) — papers to study.
-- [Paper comprehensions](papers/comprehensions.qmd) — to be added after reading.
-- [Mathematical notes](notes/index.qmd) — foundations to revisit as needed.
-- [Projects](projects/index.qmd) — possible learning exercises, not completed work.
-- [Research](research/index.qmd) — reserved for future research questions.
+- [Reading list](papers/index.qmd): papers to read
+- [Paper comprehensions](papers/comprehensions.qmd): notes on papers I've finished
+- [Mathematical notes](notes/index.qmd): optimal transport, graph learning
+- [Projects](projects/index.qmd): small computational exercises
+- [Research](research/index.qmd): open questions (none yet)
 
 For my academic profile and mathematical essays, see my [personal website](https://abhinaash.com.np/).

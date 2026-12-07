@@ -2,12 +2,8 @@
 title: "Research"
 ---
 
-I am currently at the foundational learning stage. I have not yet formulated a research question or started a research project.
-
-This section is reserved for ideas and questions that arise naturally from reading papers, learning the biological background and working through computational exercises.
+No research question yet. This page is for questions that come up while reading and working through the exercises.
 
 ## Current focus
 
-Understand the basic concepts of gene regulation and single-cell perturbation modelling, alongside the mathematical tools used in this area.
-
-Specific research questions and directions will be documented when they emerge from my studies.
+Learning the basics of gene regulation and single-cell perturbation modelling, and the maths used for them.

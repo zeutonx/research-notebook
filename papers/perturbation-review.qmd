@@ -4,9 +4,7 @@ title: "A mini-review on perturbation modelling across single-cell omic modaliti
 
 **Reading status:** Not started.
 
-Gavriilidis, G. I., Vasileiou, V., Orfanou, A., Ishaque, N., & Psomopoulos, F. (2024). *Computational and Structural Biotechnology Journal*, 23, 1886–1896.
-
-[Read the paper](https://doi.org/10.1016/j.csbj.2024.04.058)
+Source: @gavriilidis2024. [DOI link](https://doi.org/10.1016/j.csbj.2024.04.058)
 
 ## Reading checklist
 
@@ -17,4 +15,6 @@ Gavriilidis, G. I., Vasileiou, V., Orfanou, A., Ishaque, N., & Psomopoulos, F. (
 - [ ] Study the evaluation and outlook (Sections 5–6).
 - [ ] Write a summary in my own words and record remaining questions.
 
-No personal reading notes have been written yet.
+## Notes
+
+Not started.

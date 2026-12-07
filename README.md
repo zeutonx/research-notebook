@@ -1,32 +1,44 @@
 # Research Notebook
 
-A beginner's learning journal for computational biology, gene regulation, and single-cell perturbation modelling, connected to mathematical optimization, optimal transport and geometric deep learning.
+My learning notes on computational biology (gene regulation, single-cell perturbation modelling) and the maths behind it: optimization, optimal transport and graph learning.
 
-The website is built with Quarto. It is separate from [abhinaash.com.np](https://abhinaash.com.np/).
+Site: <https://zeutonx.github.io/research-notebook/> (built with Quarto, deployed from `main`). Personal site: [abhinaash.com.np](https://abhinaash.com.np/).
 
-## Current status
+## Layout
 
-- Learning the foundational concepts.
-- Initial paper on the reading list; no completed paper comprehensions yet.
-- No research question formulated yet.
-- No completed personal computational projects or biological results.
+| Path | Contents |
+|---|---|
+| `index.qmd` | Home page |
+| `concepts/` | Biology topics I'm working through |
+| `papers/` | Reading list and paper notes |
+| `notes/` | Maths notes (optimal transport, graph learning) |
+| `projects/` | Small computational exercises |
+| `research/` | Research questions, once I have some |
+| `experiments/` | Python code used by the project pages |
+| `tests/` | Unit tests for `experiments/` |
 
-The initial study guides and synthetic starter example were prepared with AI assistance. They are reference material, not evidence of completed reading, research, or independently authored experiments.
+## Running locally
 
-## Preview locally
+Requires [Quarto](https://quarto.org/docs/get-started/) and Python 3.10+. No extra Python packages are needed.
 
-Install [Quarto](https://quarto.org/docs/get-started/) and run `quarto preview` in the repository root. `quarto render` builds `_site/`.
+```bash
+quarto preview          # live preview
+quarto render           # build into _site/
+```
 
-The supplied synthetic example can be explored using Python 3.10+:
 ```bash
 python -m unittest discover -s tests -v
 python experiments/grn.py --gene A --dose -1
 ```
 
-## Publish
+## Deploying
 
-In Settings → Pages, choose GitHub Actions. The workflow renders and deploys the site from main. See the Actions tab for its status.
+Pushing to `main` runs `.github/workflows/pages.yml`, which runs the tests, renders the site and deploys it. Pages must be set to "GitHub Actions" under Settings → Pages.
 
-## Adding notes
+## Adding a page
 
-Create a .qmd page and link it in the section index and _quarto.yml. Record actual progress as it happens. Keep reading lists separate from completed summaries, and distinguish exercises from completed research.
+1. Create a `.qmd` file in the right folder.
+2. Link it from that folder's `index.qmd`.
+3. Add it to the sidebar in `_quarto.yml`.
+
+Citations go in `references.bib` and are cited as `[@key]`.

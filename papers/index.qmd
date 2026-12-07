@@ -2,10 +2,10 @@
 title: "Reading List"
 ---
 
-Papers collected for future study. Listing a paper does not mean it has been read or reviewed.
+Papers to read, with current status.
 
 | Paper | Year | Status |
 |---|---:|---|
 | [A mini-review on perturbation modelling across single-cell omic modalities](perturbation-review.qmd) | 2024 | Not started |
 
-See [Paper Comprehensions](comprehensions.qmd) for notes to be written after reading.
+Finished write-ups go in [Paper Comprehensions](comprehensions.qmd).
